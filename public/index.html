@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexis - Your Voice Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <div class="container">
+        
+        
+        <header class="header">
+            <h1 class="title">Alexis</h1>
+            <p class="subtitle">Your Personal Assistant</p>
+        </header>
+
+        
+        <div class="avatar-container">
+            <div class="avatar" id="avatar">
+                <div class="avatar-inner">
+                    <span class="avatar-icon">A</span>
+                </div>
+                <div class="pulse-ring"></div>
+                <div class="pulse-ring pulse-ring-delay"></div>
+            </div>
+            <p class="status-text" id="statusText">Ready</p>
+        </div>
+
+        
+        <div class="chat-container" id="chatContainer">
+            <div class="welcome-message">
+                <p>Welcome to Alexis Personal Assistant</p>
+                <p>Say "Hey Alexis" followed by your question</p>
+            </div>
+        </div>
+
+       
+        <div class="controls">
+            <button class="talk-button" id="talkButton">
+                <span class="button-text">Press to Talk</span>
+            </button>
+            <p class="audio-notice" id="audioNotice" style="display: none; color: #f5576c; font-size: 0.85rem; margin-top: 10px; font-style: italic;">
+                👆 Click button once to enable audio responses
+            </p>
+        </div>
+
+        
+        <footer class="footer">
+            <p>&copy; 2025 Alexis Personal Assistant</p>
+        </footer>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
